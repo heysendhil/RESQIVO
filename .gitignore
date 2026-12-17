@@ -18,3 +18,39 @@ node_modules/
 
 # macOS
 .DS_Store
+
+# --- Security hardening (security audit, 2026-12-17) ---
+# Local environment files of any kind; templates stay tracked.
+.env.*
+!.env.example
+!**/.env.example
+.envrc
+# Keys, certificates and cloud credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa*
+*credentials*.json
+service-account*.json
+gcp-key*.json
+.streamlit/secrets.toml
+# Logs and local databases
+*.log
+logs/
+*.db
+*.sqlite
+*.sqlite3
+# Next.js / Node build output (also in frontend/.gitignore)
+.next/
+out/
+coverage/
+# Tool caches and local editor config
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+*.swp
